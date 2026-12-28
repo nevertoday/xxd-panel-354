@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 354｜Chunky Ink Doodle: keeps the photo and redraws its subject and the few props that say what it is doing as round, stubby, front-facing naive shapes — each wrapped in a thick, slightly wobbly black ink line and filled with one flat opaque colour that sometimes misses the line, faces of two dot eyes and a tiny nose or short mouth, everything standing on one bold black ground line drawn across the page over a wide cream field, muted photo colours with one small bright accent, and one short line hand-lettered in the same chunky ink beside the subject like a comic-panel aside. No perspective, shading or highlights; scenes are reduced to one element. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-354 or asks for a chunky ink-line doodle, naive picture-book drawing or bold-outline cartoon from a photo.",
-  "short_description": "粗墨涂鸦：把照片主体画成粗黑墨线圈住的圆胖简笔形，站在一条粗地面线上",
+  "short_description": "粗黑地面线·平涂色块·早教布书：把照片主体画成粗黑墨线圈住的圆胖简笔形，站在一条粗地面线上",
   "zh-CN": {
-    "name": "粗墨涂鸦",
+    "name": "粗黑地面线·平涂色块·早教布书",
+    "old_name": "粗墨涂鸦",
+    "open": "拿粗马克笔画过小人吗？它用粗黑线勾出圆胖简笔，踩在横黑线上，旁边飘着大白话。",
+    "points": [
+      {
+        "title": "连木屑都磨圆了边",
+        "text": "坐在木屑上的棕红小猪那张，鼻头沾着一圈奶黄小点。原图扎手的木屑堆，画里顶着圆黑弧，平涂成浅黄。这堆碎屑看着像软毛毡，不再扎手，铺在脚边也不显乱。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "把空留到头顶上",
+        "text": "街头骑车人群那张，糊成残影的车流定格成了两排圆头小人。中下两排从左排到右，顶上却空着大片奶油底。空留得够宽，手写字待在上面不挤，底下人再多也不闷。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "背景全删了，人怎么才不飘？脚下给一条横贯左右的粗黑线就行。线一横，谁站着、谁在骑车都有了着落，街道和房子不画也想得出来。画排队买早点的人最合适，一条线站满一队。",
+    "trick_prompt": "浅奶油底粗墨线稚拙涂鸦，圆胖简笔落在横贯粗黑地面线上，线内平涂哑色无光影，上方留白配手写字。",
+    "when": "有明确动作的日常照：带狗散步、修门、骑车出门。背景乱或拍糊了也能救。",
     "tagline": "把照片主体画成粗墨线圈住的圆胖简笔形，站在一条粗黑地面线上。",
     "look": "主体和最能说明它在做什么的一两样小道具被画成正面的圆胖简笔形，外形圆润略歪、比例短胖，人和动物头大身小，脸上只有两颗小黑点眼睛和一个小鼻头或一笔短嘴，毛发和枝叶只把外轮廓画成一串小圆鼓包。每样东西都被一圈粗而微微抖动、线头圆钝的黑色墨线圈住，线里只平涂一块不透明的颜色，偶尔没对准线，没有阴影和高光。它们都站在一条从左画到右的粗黑地面线上，主体略偏一侧，上方是大片奶油色空底。颜色取照片里有存在感的颜色并略降饱和，只有一处小亮色跳出来；主体旁用同样粗的墨线手写一句圆胖小话，像漫画格里冒出来的。",
     "traits": [
