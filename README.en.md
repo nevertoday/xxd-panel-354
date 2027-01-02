@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 354｜Chunky Ink Doodle
+# XXD Panel 354｜Chunky Ground Line · Flat Colour · Toddler Cloth Book
 
 **Draws the subject of your photo as stubby shapes in thick ink outlines, standing on one bold ground line.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Ever drawn little people with a chunky marker? This style uses thick black lines to sketch round, stubby figures standing on a horizontal black line, with a plainspoken caption floating beside them.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="Even the wood shavings look soft"><br><sub>04 · Piglet</sub><br><strong>Even the wood shavings look soft</strong><br>In the image of the reddish-brown pig sitting on wood shavings, its snout is dotted with a ring of pale yellow flecks. The prickly heap in the original photo becomes a rounded black arc, filled flat with pale yellow in the drawing. The shavings look like soft, moulded felt now; spread around the pig's feet, they don't make the picture feel messy.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Leave the space above their heads"><br><sub>06 · Cyclists</sub><br><strong>Leave the space above their heads</strong><br>In the street image with a crowd of cyclists, the blurred cyclists are frozen into two rows of round-headed figures. The two rows fill the lower middle from left to right, while a broad stretch of creamy background stays empty above them. There's room for handwritten text up there, and the crowd below still feels open.</td>
+  </tr>
+</table>
+
+**Steal this trick:** With the background gone, how do people avoid looking like they're floating? Give them one thick black line running across the ground beneath their feet. That line gives everyone a place to stand or ride, and lets you imagine the street and buildings without drawing them. It works especially well for a queue of people buying breakfast, all lined up along one stroke.
+
+Copy this line:
+
+> Naïve doodle in chunky ink lines on a pale cream background, round stubby figures resting on a thick black ground line running across the image, flat muted colours inside the lines with no shading, open space above with handwritten text.
+
+**When to use it:** Everyday photos with a clear action: walking a dog, fixing a door, or heading out by bike. It can rescue a messy background or a blurry shot, too.
+
+**Formerly:** Chunky Ink Doodle<br>**Keywords:** Thick, wobbly black ink line · Flat colour fills · Stubby naive front-on shapes · Bold ground line across the page · Cream field · Chunky handwritten aside
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 354 prompt.
 
-- **What it looks like:** The subject and one or two props that say what it is doing become round, stubby, front-facing shapes, a little lopsided, with people and animals big-headed and small-bodied, faces of just two black dot eyes and a tiny nose or short mouth, and fur or foliage drawn only as a run of small round bumps along the outline. Every element is wrapped in a thick, slightly wobbly black ink line with blunt ends and filled with one flat opaque colour that sometimes misses the line, with no shadows or highlights. They all stand on one bold black ground line drawn from left to right, the subject a little to one side, under a wide cream field. Colours are the photo's most present hues, slightly muted, with one small bright accent, and beside the subject one chubby line is hand-lettered in the same thick ink, like an aside popping up in a comic panel.
-- **Keywords:** Thick, wobbly black ink line · Flat colour fills · Stubby naive front-on shapes · Bold ground line across the page · Cream field · Chunky handwritten aside
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

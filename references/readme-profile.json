@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 354｜Chunky Ink Doodle: keeps the photo and redraws its subject and the few props that say what it is doing as round, stubby, front-facing naive shapes — each wrapped in a thick, slightly wobbly black ink line and filled with one flat opaque colour that sometimes misses the line, faces of two dot eyes and a tiny nose or short mouth, everything standing on one bold black ground line drawn across the page over a wide cream field, muted photo colours with one small bright accent, and one short line hand-lettered in the same chunky ink beside the subject like a comic-panel aside. No perspective, shading or highlights; scenes are reduced to one element. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-354 or asks for a chunky ink-line doodle, naive picture-book drawing or bold-outline cartoon from a photo.",
+  "skill_description": "XXD Panel 354｜Chunky Ground Line · Flat Colour · Toddler Cloth Book: keeps the photo and redraws its subject and the few props that say what it is doing as round, stubby, front-facing naive shapes — each wrapped in a thick, slightly wobbly black ink line and filled with one flat opaque colour that sometimes misses the line, faces of two dot eyes and a tiny nose or short mouth, everything standing on one bold black ground line drawn across the page over a wide cream field, muted photo colours with one small bright accent, and one short line hand-lettered in the same chunky ink beside the subject like a comic-panel aside. No perspective, shading or highlights; scenes are reduced to one element. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-354 or asks for a chunky ink-line doodle, naive picture-book drawing or bold-outline cartoon from a photo.",
   "short_description": "粗黑地面线·平涂色块·早教布书：把照片主体画成粗黑墨线圈住的圆胖简笔形，站在一条粗地面线上",
   "zh-CN": {
     "name": "粗黑地面线·平涂色块·早教布书",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Chunky Ink Doodle",
+    "name": "Chunky Ground Line · Flat Colour · Toddler Cloth Book",
+    "old_name": "Chunky Ink Doodle",
+    "open": "Ever drawn little people with a chunky marker? This style uses thick black lines to sketch round, stubby figures standing on a horizontal black line, with a plainspoken caption floating beside them.",
+    "points": [
+      {
+        "title": "Even the wood shavings look soft",
+        "text": "In the image of the reddish-brown pig sitting on wood shavings, its snout is dotted with a ring of pale yellow flecks. The prickly heap in the original photo becomes a rounded black arc, filled flat with pale yellow in the drawing. The shavings look like soft, moulded felt now; spread around the pig's feet, they don't make the picture feel messy.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "Leave the space above their heads",
+        "text": "In the street image with a crowd of cyclists, the blurred cyclists are frozen into two rows of round-headed figures. The two rows fill the lower middle from left to right, while a broad stretch of creamy background stays empty above them. There's room for handwritten text up there, and the crowd below still feels open.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "With the background gone, how do people avoid looking like they're floating? Give them one thick black line running across the ground beneath their feet. That line gives everyone a place to stand or ride, and lets you imagine the street and buildings without drawing them. It works especially well for a queue of people buying breakfast, all lined up along one stroke.",
+    "trick_prompt": "Naïve doodle in chunky ink lines on a pale cream background, round stubby figures resting on a thick black ground line running across the image, flat muted colours inside the lines with no shading, open space above with handwritten text.",
+    "when": "Everyday photos with a clear action: walking a dog, fixing a door, or heading out by bike. It can rescue a messy background or a blurry shot, too.",
     "tagline": "Draws the subject of your photo as stubby shapes in thick ink outlines, standing on one bold ground line.",
     "look": "The subject and one or two props that say what it is doing become round, stubby, front-facing shapes, a little lopsided, with people and animals big-headed and small-bodied, faces of just two black dot eyes and a tiny nose or short mouth, and fur or foliage drawn only as a run of small round bumps along the outline. Every element is wrapped in a thick, slightly wobbly black ink line with blunt ends and filled with one flat opaque colour that sometimes misses the line, with no shadows or highlights. They all stand on one bold black ground line drawn from left to right, the subject a little to one side, under a wide cream field. Colours are the photo's most present hues, slightly muted, with one small bright accent, and beside the subject one chubby line is hand-lettered in the same thick ink, like an aside popping up in a comic panel.",
     "traits": [
@@ -65,15 +82,32 @@
     ]
   },
   "ja": {
-    "name": "太墨の落書き",
-    "tagline": "写真の主役を太い墨線で囲んだずんぐりした簡単な形にし、一本の太い地面線の上に立たせます。",
+    "name": "太い黒の地面線・ベタ塗り・知育布絵本",
+    "old_name": "太墨の落書き",
+    "open": "太いマーカーで人を描いたことはありますか？丸っこい素朴な線画を太い黒線で囲み、横1本の黒線に立たせて、そばには気取らないひと言を添えています。",
+    "points": [
+      {
+        "title": "木くずまで丸く",
+        "text": "木くずの上に座る赤茶色の子ブタの絵です。鼻先には、淡い黄色の小さな点が輪になっています。元の写真ではチクチクしそうな木くずの山を、絵では黒い丸い弧で囲み、淡い黄色でベタ塗りしています。ふわっとしたフェルトのように見えて、足元に広がっていても散らかった感じがしません。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "頭の上に余白",
+        "text": "街で自転車に乗る人たちの絵です。残像のようにぼけた自転車の流れが、丸い頭の小さな人たち二列に描き直されています。下寄りの二列は左から右へ並び、頭の上には広いクリーム色の余白があります。余白が広いので、手書きの文字が窮屈にならず、下に人が多くても画面が重たく見えません。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "背景をすっかり消したら、人が浮いて見えないようにするには？足元に、左右へ横切る太い黒線を1本引くだけです。線が1本あれば、立っている人も自転車に乗っている人も地面に落ち着き、街並みや家を描かなくても様子が思い浮かびます。朝ごはんを買うために並ぶ人たちを描くのにぴったりで、一列に並んだ人たちを1本の線の上に描けます。",
+    "trick_prompt": "薄いクリーム色の背景、太い墨線の素朴な落書き、丸っこい線画を左右に横切る太い黒い地面線に立たせる。線の内側は影をつけず、くすんだ色でベタ塗りし、上部に余白を残して手書き文字を添える。",
+    "when": "動きがはっきりした日常の写真に。犬の散歩、ドアの修理、自転車で出かける場面などです。背景がごちゃついていたり、ぼけていたりしても活かせます。",
+    "tagline": "写真の主役を、太い墨線で囲んだ丸っこい形に描き、1本の太い黒い地面線の上に立たせます。",
     "look": "主役と、何をしているかを伝える小道具一、二点を、正面向きのずんぐり丸い簡単な形に描きます。形は丸く少しゆがみ、比率は短く太く、人や動物は頭が大きく体は小さく、顔は小さな黒い点の目二つと小さな鼻か短い口だけ。毛並みや枝葉は外側の輪郭を小さな丸いふくらみの連なりにするだけです。どれも太くてわずかに震える、線の端が丸い黒い墨線で囲まれ、中は不透明な一色で平塗りされ、ときどき線からずれます。影もハイライトもありません。すべてが左から右へ引いた一本の太い黒い地面線の上に立ち、主役は少し片側に寄り、上には広いクリーム色の余白があります。色は写真で存在感のある色を少し抑え、小さな明るい色が一か所だけ跳ねます。主役のそばには同じ太い墨線で丸っこい手書きのひと言が、漫画のコマにぽろっと出たせりふのように入ります。",
     "traits": [
-      "太くわずかに震える黒い墨線",
-      "平塗りの色面",
-      "ずんぐりした正面の素朴な形",
-      "画面を横切る太い地面線",
-      "クリーム色の余白",
+      "太くて少し揺れる黒い墨線",
+      "ベタ塗りの色面",
+      "丸っこく素朴な正面向きの線画",
+      "画面を横切る太い黒い地面線",
+      "クリーム色の無地背景",
       "丸っこい手書きのひと言"
     ],
     "good": [
@@ -88,15 +122,32 @@
     ]
   },
   "ko": {
-    "name": "굵은 먹선 낙서",
-    "tagline": "사진 속 주인공을 굵은 먹선으로 두른 통통한 간단한 형태로 그려 굵은 땅선 하나 위에 세웁니다.",
+    "name": "굵은 검은 바닥선 · 평면 채색 · 아기용 헝겊 그림책",
+    "old_name": "굵은 먹선 낙서",
+    "open": "굵은 매직으로 사람을 그려 본 적 있나요? 굵은 검은 선으로 통통한 작은 사람을 간단하게 그리고, 가로 검은 선 위에 세워요. 옆에는 아주 쉬운 말 한마디가 둥실 떠 있어요.",
+    "points": [
+      {
+        "title": "나무 부스러기까지 둥글게",
+        "text": "나무 부스러기 위에 앉은 적갈색 돼지 그림이에요. 코 주변에는 연한 노란 점이 한 바퀴 둘러 있어요. 원본 사진에서는 따갑게 보이는 나무 부스러기 더미가 그림에서는 둥근 검은 곡선으로 윤곽을 잡고 연한 노란색으로 평면 채색됐어요. 부드러운 털 펠트처럼 보여 더는 따가워 보이지 않고, 발치에 깔려 있어도 어수선하지 않아요.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "머리 위에 여백 남기기",
+        "text": "길에서 자전거를 타는 사람들 그림이에요. 잔상처럼 흐릿하던 자전거 행렬이 둥근 머리의 작은 사람 두 줄로 멈춰 섰어요. 중간과 아래쪽의 두 줄은 왼쪽부터 오른쪽까지 이어지고, 맨 위에는 크림색 여백이 넓게 남아 있어요. 여백이 넉넉해서 손글씨가 위쪽에 있어도 답답하지 않고, 아래에 사람이 많아도 그림이 꽉 막혀 보이지 않아요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "배경을 전부 지우면 사람 그림이 붕 떠 보이지 않게 하려면 어떻게 해야 할까요? 발밑에 왼쪽부터 오른쪽까지 이어지는 굵은 검은 선 하나를 그으면 돼요. 선 하나만 그어도 누가 서 있고 누가 자전거를 타는지 안정감이 생겨요. 길과 집을 그리지 않아도 떠올릴 수 있죠. 아침으로 먹을 것을 사려고 줄 선 사람들을 그릴 때 특히 잘 맞아요. 한 줄 위에 사람들을 세우면 돼요.",
+    "trick_prompt": "옅은 크림색 바탕, 굵은 잉크선의 서툰 낙서, 통통한 작은 사람 형태가 가로로 길게 이어지는 굵은 검은 바닥선 위에 놓인 모습, 선 안은 무광 색으로 평면 채색하고 그림자는 없이, 위쪽 여백에는 손글씨",
+    "when": "동작이 분명한 일상 사진에 잘 맞아요. 개를 산책시키거나, 문을 고치거나, 자전거를 타고 나서는 장면이요. 배경이 어수선하거나 흐릿하게 찍혔어도 살릴 수 있어요.",
+    "tagline": "사진 속 주인공을 굵은 먹선으로 둘러싼 통통한 단순화 형태로 그리고, 굵은 검은 바닥선 하나 위에 서 있게 해요.",
     "look": "주인공과 무엇을 하고 있는지 알려 주는 소품 한두 개를 정면을 본 통통하고 둥근 간단한 형태로 그립니다. 형태는 둥글고 살짝 비뚤며 비율은 짧고 통통하고, 사람과 동물은 머리가 크고 몸이 작으며, 얼굴은 작은 검은 점 눈 두 개와 작은 코나 짧은 입 한 획뿐입니다. 털과 나뭇잎은 바깥 윤곽만 작고 둥근 혹이 이어진 모양으로 그립니다. 모든 것이 굵고 살짝 떨리는, 끝이 뭉툭한 검은 먹선으로 둘러지고, 안은 불투명한 한 색으로 평칠되어 가끔 선에서 어긋납니다. 그림자도 하이라이트도 없습니다. 모두 왼쪽에서 오른쪽으로 그은 굵은 검은 땅선 하나 위에 서고, 주인공은 한쪽으로 조금 치우치며, 위는 넓은 크림색 여백입니다. 색은 사진에서 존재감 있는 색을 조금 누그러뜨리고 작은 밝은 색 하나만 튀게 둡니다. 주인공 옆에는 같은 굵은 먹선으로 쓴 통통한 손글씨 한마디가 만화 칸에 툭 튀어나온 말처럼 들어갑니다.",
     "traits": [
       "굵고 살짝 떨리는 검은 먹선",
-      "평칠 색면",
-      "통통하고 소박한 정면 형태",
-      "화면을 가로지르는 굵은 땅선",
-      "크림색 여백",
+      "평면 채색",
+      "정면을 향한 통통하고 서툰 단순화 형태",
+      "화면을 가로지르는 굵은 검은 바닥선",
+      "크림색 바탕",
       "통통한 손글씨 한마디"
     ],
     "good": [
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "خربشة الحبر العريض",
-    "tagline": "يرسم العنصر الرئيسي في صورتك أشكالاً ممتلئة قصيرة بحدود حبر عريضة، تقف على خط أرض أسود عريض واحد.",
+    "name": "خط أسود عريض للأرض · تلوين مسطح · كتاب قماشي للتعليم المبكر",
+    "old_name": "خربشة الحبر العريض",
+    "open": "هل سبق أن رسمت شخصيات صغيرة بقلم تحديد عريض؟ هنا تحددها خطوط سوداء سميكة، بأجسام مستديرة وممتلئة، وتقف على خط أسود أفقي، وبجانبها كلمات بسيطة وعفوية.",
+    "points": [
+      {
+        "title": "حتى نشارة الخشب صارت ناعمة الحواف",
+        "text": "في صورة الخنزير الصغير الأحمر البني الجالس على نشارة الخشب، تظهر حول أنفه نقاط صغيرة بلون كريمي مائل إلى الأصفر. كومة النشارة الخشنة في الصورة الأصلية صارت في الرسم قوساً أسود مستديراً، ولُوّنت بلون أصفر فاتح. تبدو النشارة كأنها لباد ناعم، فلا تبدو خشنة ولا فوضوية عند قدميه.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "مساحة واسعة فوق الرؤوس",
+        "text": "في صورة حشد راكبي الدراجات في الشارع، تحولت حركة الدراجات المموهة إلى صفين من شخصيات صغيرة مستديرة الرؤوس. يمتد الصفان في الجزء الأوسط والسفلي من اليسار إلى اليمين، بينما تبقى مساحة واسعة بلون كريمي في الأعلى. تتسع المساحة للكتابة اليدوية من دون ازدحام، فلا يبدو أسفلها مكتوماً مهما كثر الناس.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "حين تُحذف الخلفية كلها، كيف لا تبدو الشخصيات معلّقة؟ يكفي خط أسود عريض يمثّل الأرض ويمتد من اليسار إلى اليمين تحت أقدامها. بهذا الخط يتضح من يقف ومن يركب دراجة، ويمكن تخيل الشارع والبيوت من دون رسمها. يناسب ذلك مشهد أشخاص ينتظرون لشراء الفطور؛ فصف كامل يقف على خط واحد.",
+    "trick_prompt": "خربشات طفولية بخطوط حبر سميكة على خلفية كريمية فاتحة، شخصيات بسيطة مستديرة وممتلئة تقع على خط أسود عريض يمتد من اليسار إلى اليمين ويمثّل الأرض، تلوين مسطح بألوان مطفأة غير لامعة من دون ظلال، ومساحة فارغة في الأعلى مع كتابة يدوية.",
+    "when": "صور يومية فيها حركة واضحة: تمشية كلب، إصلاح باب، أو الخروج بالدراجة. يمكن إنقاذها حتى لو كانت الخلفية مزدحمة أو الصورة ضبابية.",
+    "tagline": "يحوّل موضوع الصورة إلى أشكال بسيطة مستديرة وممتلئة، تحدّها خطوط حبر سميكة، وتقف على خط أسود عريض يمثّل الأرض.",
     "look": "يتحول العنصر وأداة أو اثنتان توضّحان ما يفعله إلى أشكال مستديرة قصيرة ممتلئة تُرى من الأمام، مائلة قليلاً، والناس والحيوانات برؤوس كبيرة وأجسام صغيرة، ووجوههم نقطتان سوداوان للعينين وأنف صغير أو فم قصير، ويُرسم الفرو أو أوراق الشجر سلسلةً من نتوءات صغيرة مستديرة على الحدود الخارجية فقط. يحيط بكل عنصر خط حبر أسود عريض يرتجف قليلاً وأطرافه مدوّرة، ويُملأ بلون واحد مسطّح غير شفاف يخطئ الخط أحياناً، بلا ظلال ولا إضاءات. تقف كلها على خط أرض أسود عريض واحد ممتد من اليسار إلى اليمين، والعنصر مائل قليلاً إلى جانب، وفوقها مساحة واسعة بلون الكريم. الألوان هي أبرز ألوان الصورة بعد تخفيفها قليلاً، مع لمسة مشرقة صغيرة واحدة، وبجانب العنصر جملة قصيرة ممتلئة الحروف بخط اليد بالحبر العريض نفسه، كتعليق يقفز في مربّع قصة مصوّرة.",
     "traits": [
-      "خط حبر أسود عريض مرتجف",
-      "ألوان مسطّحة",
-      "أشكال أمامية ممتلئة عفوية",
-      "خط أرض عريض يعبر الصفحة",
-      "مساحة بلون الكريم",
-      "تعليق ممتلئ بخط اليد"
+      "خطوط حبر سوداء سميكة ومهتزّة قليلاً",
+      "مساحات لونية مسطحة",
+      "أشكال بسيطة مستديرة وممتلئة وطفولية من الأمام",
+      "خط أسود عريض يمثّل الأرض ويمتد عبر الصورة",
+      "خلفية فارغة بلون كريمي",
+      "عبارات قصيرة ممتلئة بخط اليد"
     ],
     "good": [
       "صور فيها حركة أو لحظة يومية صغيرة: شخص يمشّي كلبه، يدان تعجنان، شخص يحمل كيس مشتريات",
